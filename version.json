@@ -1,13 +1,20 @@
 {
-  "versionCode": 97,
-  "versionName": "9.7",
-  "size": 1392436,
+  "versionCode": 983,
+  "versionName": "9.8.3",
+  "size": 1404724,
   "urls": [
-    "https://aka.doubaocdn.com/s/z4859BvK5V"
+    "https://github.com/ALHK7/paiban-update/releases/download/v9.8.3/paiban_v9.8.3.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.3.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.3.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.3.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.3.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.3.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.3.apk"
   ],
   "notes": [
-    "修正关于页版本号不随包更新",
-    "新增距上班30分钟内的即将上班状态（首页+小部件）"
+    "更新包改成 GitHub 永久直链，不再依赖临时链接",
+    "下载前先给多条线路测速，自动走最快的那条",
+    "某条线路下不动会自动换下一条"
   ],
   "minSdk": 24
 }
