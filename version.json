@@ -1,19 +1,18 @@
 {
-  "versionCode": 1010,
-  "versionName": "10.1",
-  "size": 1589226,
+  "versionCode": 1020,
+  "versionName": "10.2",
+  "size": 1544170,
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v10.1/paiban_v10.1.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.1.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.1.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.1.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.1.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.1.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.1.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v10.2/paiban_v10.2.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.apk"
   ],
   "notes": [
-    "准备下班动画重做 9 帧，去掉像摘帽的举手帧，帽子不再被裁",
-    "每次更新都重新并发测速挑最快线路"
+    "准备下班改 7 帧、去掉抬手，脚下白影扣干净，不再有杂点"
   ],
   "minSdk": 24
 }
