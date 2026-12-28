@@ -1,20 +1,20 @@
 {
-  "versionCode": 987,
-  "versionName": "9.8.7",
-  "size": 1581034,
+  "versionCode": 988,
+  "versionName": "9.8.8",
+  "size": 1519594,
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v9.8.7/paiban_v9.8.7.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.7.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.7.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.7.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.7.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.7.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.7.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v9.8.8/paiban_v9.8.8.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.8.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.8.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.8.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.8.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.8.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.8.apk"
   ],
   "notes": [
-    "准备下班动画改成来回放，不再每个循环跳回开头",
-    "8 帧按头顶橘子对齐尺寸和位置，不再忽大忽小",
-    "节奏放慢到 140ms，看着更稳"
+    "更新说明改成按版本号取，不再显示几个月前的旧内容",
+    "准备下班动画只剩 5 帧原地小动作，来回播放衔接自然",
+    "首页日历翻月加了滑动过渡，不再一下闪过去"
   ],
   "minSdk": 24
 }
