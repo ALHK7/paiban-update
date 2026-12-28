@@ -1,20 +1,20 @@
 {
-  "versionCode": 985,
-  "versionName": "9.8.5",
-  "size": 1404724,
+  "versionCode": 986,
+  "versionName": "9.8.6",
+  "size": 1572842,
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v9.8.5/paiban_v9.8.5.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.5.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.5.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.5.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.5.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.5.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.5.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v9.8.6/paiban_v9.8.6.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.6.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.6.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.6.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.6.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.6.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.6.apk"
   ],
   "notes": [
-    "挑下载线路改成同时并发，谁先到用谁，不再一条条排队等",
-    "上次用通的线路会记住，下次直接开下",
-    "页面背景通铺到状态栏一块保持不变"
+    "新增「准备下班」状态：下班前 30 分钟内自动切换",
+    "噜噜和噜妹各加了一套 8 帧准备下班动画",
+    "桌面小部件同步显示准备下班"
   ],
   "minSdk": 24
 }
