@@ -1,20 +1,20 @@
 {
-  "versionCode": 983,
-  "versionName": "9.8.3",
+  "versionCode": 984,
+  "versionName": "9.8.4",
   "size": 1404724,
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v9.8.3/paiban_v9.8.3.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.3.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.3.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.3.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.3.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.3.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.3.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v9.8.4/paiban_v9.8.4.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.4.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.4.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.4.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.4.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v9.8.4.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v9.8.4.apk"
   ],
   "notes": [
-    "更新包改成 GitHub 永久直链，不再依赖临时链接",
-    "下载前先给多条线路测速，自动走最快的那条",
-    "某条线路下不动会自动换下一条"
+    "页面背景一直铺到屏幕最顶端，状态栏那块不再是另一条颜色",
+    "状态栏图标颜色自动跟着亮/暗主题走",
+    "更新下载会先给多条线路测速，走最快的"
   ],
   "minSdk": 24
 }
