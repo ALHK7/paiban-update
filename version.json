@@ -1,16 +1,16 @@
 {
- "versionCode": 100212,
- "versionName": "10.2.12",
+ "versionCode": 100213,
+ "versionName": "10.2.13",
  "size": 1552439,
- "md5": "c88c4faf8e96600bc7ceedbe64d0c099",
+ "md5": "f1359329d2907bddbc5dec538789f7e1",
  "urls": [
-  "https://github.com/ALHK7/paiban-update/releases/download/v10.2.12/paiban_v10.2.12.apk",
-  "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.12.apk",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.12.apk",
-  "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.12.apk",
-  "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.12.apk",
-  "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.12.apk",
-  "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.12.apk"
+  "https://github.com/ALHK7/paiban-update/releases/download/v10.2.13/paiban_v10.2.13.apk",
+  "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.13.apk",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.13.apk",
+  "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.13.apk",
+  "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.13.apk",
+  "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.13.apk",
+  "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.13.apk"
  ],
- "notes": "重启改回闹钟拉起并单实例，不再开两个"
+ "notes": "去掉重启提示，换外观当场生效；重建合并并复用精灵缓存"
 }
