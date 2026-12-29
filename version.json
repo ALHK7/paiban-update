@@ -1,21 +1,20 @@
 {
-  "versionCode": 100220,
-  "versionName": "10.2.20",
-  "size": 1560631,
+  "versionCode": 100221,
+  "versionName": "10.2.21",
+  "size": 1564727,
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.20/paiban_v10.2.20.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.20.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.20.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.20.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.20.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.20.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.20.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.21/paiban_v10.2.21.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.21.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.21.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.21.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.21.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.21.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.21.apk"
   ],
   "notes": [
-    "班次设置按科室分开",
-    "每个科室一套班次，各改各的",
-    "换科室后日历与通知跟着当前科室",
-    "老的班次自动搬进急诊科"
+    "首页加科室周次胶囊",
+    "长按选 1–14 周",
+    "14 周一轮自动往下走"
   ],
   "minSdk": 24
 }
