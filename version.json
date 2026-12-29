@@ -1,20 +1,17 @@
 {
-  "versionCode": 100224,
-  "versionName": "10.2.24",
-  "size": 1564727,
-  "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.24/paiban_v10.2.24.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.24.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.24.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.24.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.24.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.24.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.24.apk"
-  ],
-  "notes": [
-    "修夜班凌晨误显示上班中",
-    "需昨天也是同一夜班",
-    "小部件同步修"
-  ],
-  "minSdk": 24
+ "versionCode": 100225,
+ "versionName": "10.2.25",
+ "size": 1568823,
+ "md5": "14a55ce2c5dcc4ae467df563e419fd45",
+ "urls": [
+  "https://github.com/ALHK7/paiban-update/releases/download/v10.2.25/paiban_v10.2.25.apk",
+  "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.25.apk",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.25.apk",
+  "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.25.apk",
+  "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.25.apk",
+  "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.25.apk",
+  "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.25.apk"
+ ],
+ "notes": "提醒里的夜班跨零点问题全面修正",
+ "force": false
 }
