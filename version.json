@@ -1,16 +1,16 @@
 {
- "versionCode": 100210,
- "versionName": "10.2.10",
+ "versionCode": 100211,
+ "versionName": "10.2.11",
  "size": 1552439,
- "md5": "73aa2ffd5c8f2d35c3e6dbad05e59d95",
+ "md5": "0d1ae1efb57f02cadabbfbc05fa3b1f7",
  "urls": [
-  "https://github.com/ALHK7/paiban-update/releases/download/v10.2.10/paiban_v10.2.10.apk",
-  "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.10.apk",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.10.apk",
-  "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.10.apk",
-  "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.10.apk",
-  "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.10.apk",
-  "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.10.apk"
+  "https://github.com/ALHK7/paiban-update/releases/download/v10.2.11/paiban_v10.2.11.apk",
+  "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.11.apk",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.11.apk",
+  "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.11.apk",
+  "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.11.apk",
+  "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.11.apk",
+  "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.11.apk"
  ],
- "notes": "修好换主题的重启问题；配色加自动/手动，扩到16套"
+ "notes": "换主题/日夜模式改为一键重启并修好重启；配色16套+自动/手动"
 }
