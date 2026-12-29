@@ -1,16 +1,20 @@
 {
- "versionCode": 100215,
- "versionName": "10.2.15",
- "size": 1556535,
- "md5": "3362d85db635c3c3a75bb55fb6abda7c",
- "urls": [
-  "https://github.com/ALHK7/paiban-update/releases/download/v10.2.15/paiban_v10.2.15.apk",
-  "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.15.apk",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.15.apk",
-  "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.15.apk",
-  "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.15.apk",
-  "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.15.apk",
-  "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.15.apk"
- ],
- "notes": "修半透明残留导致的离屏合成；面板加帧率"
+  "versionCode": 100216,
+  "versionName": "10.2.16",
+  "size": 1556535,
+  "urls": [
+    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.16/paiban_v10.2.16.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.16.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.16.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.16.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.16.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.16.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.16.apk"
+  ],
+  "notes": [
+    "换外观只重建正在看的那一页，另外四页切过去再建",
+    "连点几下自动合并成一次重建",
+    "云端压测 10 轮外观切换 + 切遍五页：控件数、吉祥物、离屏图层都稳定"
+  ],
+  "minSdk": 24
 }
