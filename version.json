@@ -1,22 +1,20 @@
 {
-  "versionCode": 100217,
-  "versionName": "10.2.17",
+  "versionCode": 100218,
+  "versionName": "10.2.18",
   "size": 1560631,
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.17/paiban_v10.2.17.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.17.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.17.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.17.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.17.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.17.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.17.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.18/paiban_v10.2.18.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.18.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.18.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.18.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.18.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.18.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.18.apk"
   ],
   "notes": [
-    "五页照旧一次建齐",
-    "设置页十四张卡片改为点开才建",
-    "设置页构建 128ms→28ms",
-    "配色卡少建 48 个控件",
-    "换外观不再整窗重搭"
+    "夜间统计胶囊字色按底色自动换深/浅",
+    "日历小标签同步修",
+    "16 套配色日夜对比度全部 ≥4.5:1"
   ],
   "minSdk": 24
 }
