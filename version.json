@@ -1,20 +1,21 @@
 {
-  "versionCode": 100219,
-  "versionName": "10.2.19",
+  "versionCode": 100220,
+  "versionName": "10.2.20",
   "size": 1560631,
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.19/paiban_v10.2.19.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.19.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.19.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.19.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.19.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.19.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.19.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.20/paiban_v10.2.20.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.20.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.20.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.20.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.20.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.20.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.20.apk"
   ],
   "notes": [
-    "修换外观后日历日期消失",
-    "关怀通知开关按真实状态显示",
-    "新装默认开启关怀通知"
+    "班次设置按科室分开",
+    "每个科室一套班次，各改各的",
+    "换科室后日历与通知跟着当前科室",
+    "老的班次自动搬进急诊科"
   ],
   "minSdk": 24
 }
