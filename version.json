@@ -1,20 +1,20 @@
 {
-  "versionCode": 100208,
-  "versionName": "10.2.8",
+  "versionCode": 100209,
+  "versionName": "10.2.9",
   "size": 1552439,
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.8/paiban_v10.2.8.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.8.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.8.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.8.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.8.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.8.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.8.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.9/paiban_v10.2.9.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.9.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.9.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.9.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.9.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.9.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.9.apk"
   ],
   "notes": [
-    "每日通知：6 点后第一次亮屏且已解锁就弹，最晚拖到 7 点",
-    "7 点整还没弹过就直接弹一条，不看屏幕",
-    "当天只一条，第二天 6 点重新开始"
+    "换配色不用重启了，选完原地换色",
+    "换主题还是提示重启（主题影响控件结构）",
+    "修好重启后「开一次又再开一次」的双开"
   ],
   "minSdk": 24
 }
