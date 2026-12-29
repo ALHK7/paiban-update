@@ -1,18 +1,20 @@
 {
-  "versionCode": 1020,
-  "versionName": "10.2",
+  "versionCode": 100201,
+  "versionName": "10.2.1",
   "size": 1544170,
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v10.2/paiban_v10.2.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.1/paiban_v10.2.1.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.1.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.1.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.1.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.1.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.1.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.1.apk"
   ],
   "notes": [
-    "准备下班改 7 帧、去掉抬手，脚下白影扣干净，不再有杂点"
+    "首页会跟着时间自己刷新了：跨天、进入「准备下班」那半小时、改了手机时间都立刻重算",
+    "回到前台或停在首页放着一分钟也会自动对齐，不用再杀后台重进",
+    "小部件同步对齐到当天"
   ],
   "minSdk": 24
 }
