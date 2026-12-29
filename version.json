@@ -1,20 +1,22 @@
 {
-  "versionCode": 100201,
-  "versionName": "10.2.1",
-  "size": 1544170,
+  "versionCode": 100202,
+  "versionName": "10.2.2",
+  "size": 1544247,
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.1/paiban_v10.2.1.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.1.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.1.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.1.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.1.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.1.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.1.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.2/paiban_v10.2.2.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.2.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.2.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.2.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.2.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.2.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.2.apk"
   ],
   "notes": [
-    "首页会跟着时间自己刷新了：跨天、进入「准备下班」那半小时、改了手机时间都立刻重算",
-    "回到前台或停在首页放着一分钟也会自动对齐，不用再杀后台重进",
-    "小部件同步对齐到当天"
+    "删掉内置自测与帧统计，后台不再每帧回调，更省电",
+    "文字对比度修正：说明文字、日历空格日期、班次和统计胶囊改成深色同系字配浅底",
+    "天气失败 30 分钟后重试、跨天自动换；回到前台不再整页重画",
+    "每日提醒改精确闹钟；小部件在换班时刻自动换状态；通知栏单色小图标",
+    "固定竖屏、关闭云备份、后台接收器不再对外开放"
   ],
   "minSdk": 24
 }
