@@ -1,22 +1,21 @@
 {
-  "versionCode": 100203,
-  "versionName": "10.2.3",
+  "versionCode": 100204,
+  "versionName": "10.2.4",
   "size": 1548343,
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.3/paiban_v10.2.3.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.3.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.3.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.3.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.3.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.3.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.3.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.4/paiban_v10.2.4.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.4.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.4.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.4.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.4.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.4.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.4.apk"
   ],
   "notes": [
-    "换主题或配色后会弹窗问要不要马上重启：点「立即重启」App 会真重开一遍，不再卡",
-    "新增「关怀通知」（设置 → 提醒与后台 → 关怀通知）：上班前 30 分钟、下班前 30 分钟各说一句",
-    "夜班多两条：上班前提醒先吃点东西，班中过半提醒喝口水、活动一下腿",
-    "荣耀手机点「自启动」能跳对页面了，跳不过去会落到应用详情并提示找哪个开关",
-    "改系统时间、换时区、App 更新完，提醒和关怀通知都会按新时间重排"
+    "关怀通知默认打开，卡片文字精简，显示「下一条」和「今天还会发几条」",
+    "新增「权限检测」（设置 → 其他 → 第二项）：通知、精确闹钟、电池优化、自启动四项状态 + 一键跳转 + 重新检测",
+    "「后台稳定运行」挪到「其他」第一项",
+    "新增 6 小时兜底自查：系统把闹钟清掉也会自己把提醒和关怀通知重排回来"
   ],
   "minSdk": 24
 }
