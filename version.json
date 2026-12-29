@@ -1,16 +1,16 @@
 {
- "versionCode": 100213,
- "versionName": "10.2.13",
- "size": 1552439,
- "md5": "f1359329d2907bddbc5dec538789f7e1",
+ "versionCode": 100214,
+ "versionName": "10.2.14",
+ "size": 1556535,
+ "md5": "521f79e4e9464b2f09b8bced05d9991d",
  "urls": [
-  "https://github.com/ALHK7/paiban-update/releases/download/v10.2.13/paiban_v10.2.13.apk",
-  "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.13.apk",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.13.apk",
-  "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.13.apk",
-  "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.13.apk",
-  "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.13.apk",
-  "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.13.apk"
+  "https://github.com/ALHK7/paiban-update/releases/download/v10.2.14/paiban_v10.2.14.apk",
+  "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.14.apk",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.14.apk",
+  "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.14.apk",
+  "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.14.apk",
+  "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.14.apk",
+  "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.14.apk"
  ],
- "notes": "去掉重启提示，换外观当场生效；重建合并并复用精灵缓存"
+ "notes": "底图复用、重建不刷小部件、长按关于看运行情况"
 }
