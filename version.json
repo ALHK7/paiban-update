@@ -1,20 +1,16 @@
 {
-  "versionCode": 100209,
-  "versionName": "10.2.9",
-  "size": 1552439,
-  "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.9/paiban_v10.2.9.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.9.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.9.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.9.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.9.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.9.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.9.apk"
-  ],
-  "notes": [
-    "换配色不用重启了，选完原地换色",
-    "换主题还是提示重启（主题影响控件结构）",
-    "修好重启后「开一次又再开一次」的双开"
-  ],
-  "minSdk": 24
+ "versionCode": 100210,
+ "versionName": "10.2.10",
+ "size": 1552439,
+ "md5": "bf346b4a50385f187226504fd9b35816",
+ "urls": [
+  "https://github.com/ALHK7/paiban-update/releases/download/v10.2.10/paiban_v10.2.10.apk",
+  "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.10.apk",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.10.apk",
+  "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.10.apk",
+  "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.10.apk",
+  "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.10.apk",
+  "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.10.apk"
+ ],
+ "notes": "修好换主题的重启问题；配色加自动/手动，扩到16套"
 }
