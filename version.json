@@ -1,21 +1,21 @@
 {
-  "versionCode": 100204,
-  "versionName": "10.2.4",
+  "versionCode": 100205,
+  "versionName": "10.2.5",
   "size": 1548343,
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.4/paiban_v10.2.4.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.4.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.4.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.4.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.4.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.4.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.4.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.5/paiban_v10.2.5.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.5.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.5.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.5.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.5.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.5.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.5.apk"
   ],
   "notes": [
-    "关怀通知默认打开，卡片文字精简，显示「下一条」和「今天还会发几条」",
-    "新增「权限检测」（设置 → 其他 → 第二项）：通知、精确闹钟、电池优化、自启动四项状态 + 一键跳转 + 重新检测",
-    "「后台稳定运行」挪到「其他」第一项",
-    "新增 6 小时兜底自查：系统把闹钟清掉也会自己把提醒和关怀通知重排回来"
+    "每日通知不再固定 7 点：改成 6 点后第一次打开 App 弹一条，一天只一次，只留开关不设时间",
+    "休假和法定假照旧提醒（今天休班 / 今天法定假）",
+    "还没导入排班的日子不会弹空通知",
+    "旧版排下的 7 点闹钟到点只清掉，不再重复弹"
   ],
   "minSdk": 24
 }
