@@ -1,20 +1,20 @@
 {
-  "versionCode": 100207,
-  "versionName": "10.2.7",
+  "versionCode": 100208,
+  "versionName": "10.2.8",
   "size": 1552439,
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.7/paiban_v10.2.7.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.7.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.7.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.7.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.7.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.7.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.7.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.8/paiban_v10.2.8.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.8.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.8.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.8.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.8.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.8.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.8.apk"
   ],
   "notes": [
-    "每日通知不用再开常驻通知：6~10 点每 20 分钟探一次，屏幕亮着且已解锁就弹，一天一次",
-    "开着常驻则一解锁立刻弹，不开也能收到",
-    "关掉每日通知会顺手撤掉探测闹钟"
+    "每日通知：6 点后第一次亮屏且已解锁就弹，最晚拖到 7 点",
+    "7 点整还没弹过就直接弹一条，不看屏幕",
+    "当天只一条，第二天 6 点重新开始"
   ],
   "minSdk": 24
 }
