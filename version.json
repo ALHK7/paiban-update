@@ -1,15 +1,15 @@
 {
-  "versionCode": 100235,
-  "versionName": "10.2.35",
+  "versionCode": 100236,
+  "versionName": "10.2.36",
   "size": 1572919,
-  "md5": "4c8aea88d92573568ba187ee5e3f020d",
+  "md5": "30f7b34491d527ea9fab257fb2135106",
   "urls": [
-    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.35/paiban_v10.2.35.apk",
-    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.35.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.35.apk",
-    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.35.apk",
-    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.35.apk",
-    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.35.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.35.apk"
+    "https://github.com/ALHK7/paiban-update/releases/download/v10.2.36/paiban_v10.2.36.apk",
+    "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.36.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.36.apk",
+    "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.36.apk",
+    "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.36.apk",
+    "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.36.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.36.apk"
   ]
 }
