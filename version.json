@@ -1,17 +1,17 @@
 {
- "versionCode": 100227,
- "versionName": "10.2.27",
+ "versionCode": 100228,
+ "versionName": "10.2.28",
  "size": 1568823,
- "md5": "31c70767b34ddd09cc501f60745b722a",
+ "md5": "bcb8c335166171e1d4d16e02ae4f89cf",
  "urls": [
-  "https://github.com/ALHK7/paiban-update/releases/download/v10.2.27/paiban_v10.2.27.apk",
-  "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.27.apk",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.27.apk",
-  "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.27.apk",
-  "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.27.apk",
-  "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.27.apk",
-  "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.27.apk"
+  "https://github.com/ALHK7/paiban-update/releases/download/v10.2.28/paiban_v10.2.28.apk",
+  "https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.28.apk",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.28.apk",
+  "https://cdn.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.28.apk",
+  "https://gcore.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.28.apk",
+  "https://fastly.jsdelivr.net/gh/ALHK7/paiban-update@main/apk/paiban_v10.2.28.apk",
+  "https://ghproxy.net/https://raw.githubusercontent.com/ALHK7/paiban-update/main/apk/paiban_v10.2.28.apk"
  ],
- "notes": "周次胶囊改半透明、字号收小、跟噜噜对齐",
+ "notes": "今日卡片顶部留白修掉，胶囊与状态标签分开",
  "force": false
 }
